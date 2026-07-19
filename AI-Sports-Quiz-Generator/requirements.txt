@@ -6,3 +6,4 @@ duckduckgo-search
 python-dotenv
 pandas
 numpy
+openai
